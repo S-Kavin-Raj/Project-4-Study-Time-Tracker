@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-image: url('backgroundimages.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #f1faff;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Container Card */
+.container {
+  width: 100%;
+  max-width: 900px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding: 50px 40px;
+  box-shadow: 0 0 25px rgba(0, 230, 255, 0.15);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(0, 230, 255, 0.1);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Title Glow Text */
+.container h2 {
+  text-align: center;
+  font-size: 2.2em;
+  color: #9be8ff;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* Labels and Inputs */
+label {
+  display: block;
+  margin-top: 24px;
+  font-size: 1em;
+  font-weight: 600;
+  color: #cceeff;
+}
+
+input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #57e0ff99;
+  background: rgba(10, 10, 10, 0.9);
+  color: #e6faff;
+  font-size: 0.95em;
+  outline: none;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+  border-color: #57e0ff;
+  box-shadow: 0 0 10px #57e0ff;
+}
+
+input::placeholder {
+  color: #88d9ff;
+  text-align: center;
+}
+
+/* Button */
+button {
+  margin-top: 30px;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #8ab2eb, #007cf0);
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1em;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+  box-shadow: 0 0 10px #00eaff80;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px #00eaff;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Table */
+table {
+  width: 100%;
+  margin-top: 40px;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 0.95em;
+  color: #def9ff;
+  box-shadow: 0 0 10px rgba(137, 247, 254, 0.05);
+}
+
+table th, table td {
+  padding: 16px;
+  text-align: center;
+  border-bottom: 1px solid #a0e9ff1f;
+}
+
+table th {
+  background: rgba(0, 230, 255, 0.1);
+  color: #8fefff;
+}
+
+table td button {
+  margin: 0 6px;
+  padding: 6px 12px;
+  font-size: 0.85em;
+  border-radius: 6px;
+  border: 1px solid #8fefff;
+  background: transparent;
+  color: #8fefff;
+  transition: 0.3s;
+}
+
+table td button:hover {
+  background: #8fefff;
+  color: #000;
+}
+
+/* Chart */
+#studyChart {
+  display: block;
+  margin: 40px auto 0;
+  max-width: 100%;
+}
+
+/* Edit/Delete Button Containers */
+.edit, .delete {
+  display: flex;
+  justify-content: center;
+  width: 60px;
+  padding: 5px;
+  margin: 5px;
+  box-shadow: none;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
